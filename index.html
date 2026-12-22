@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jover | Photographe événementiel, mariage et professionnels à Lille</title>
-<meta name="description" content="Jover, photographe à Lille et dans le Nord-Pas-de-Calais : mariages, événements et photos pour les professionnels. Des images authentiques, au plus près de l'instant.">
+<title>Jover | Photographe entreprise, mariage et PACS à Lille</title>
+<meta name="description" content="Jover, photographe à Lille et dans le Nord-Pas-de-Calais : entreprises, mariages, PACS et événements professionnels. Des images authentiques, au plus près de l'instant.">
 <meta property="og:title" content="Jover | Photographe à Lille">
-<meta property="og:description" content="Mariages, événements et photos pour les professionnels, à Lille et dans le Nord-Pas-de-Calais.">
-<meta property="og:image" content="pics/photos/og-partage.jpg">
+<meta property="og:description" content="Entreprises, mariages, PACS et événements professionnels, à Lille et dans le Nord-Pas-de-Calais.">
+<meta property="og:image" content="https://cordier5943-glitch.github.io/jover-agency-/pics/photos/og-partage.jpg">
 <meta property="og:locale" content="fr_FR">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="pics/favicon-64.png" sizes="64x64">
@@ -22,7 +22,7 @@
   --ink:#4D504A;      /* titres */
   --text:#84847C;     /* texte courant */
   --sand:#F3EEEA;     /* bandeaux clairs */
-  --stone:#8A8A82;    /* bandeau gris */
+  --stone:#6B6B64;    /* bandeau gris */
   --line:#DCD6D0;
   --white:#fff;
 }
@@ -138,6 +138,21 @@ section{padding:7rem 0}
 .cta .btn{color:var(--white);border-color:var(--white)}
 .cta .btn:hover{background:var(--white);color:var(--ink)}
 
+.price{text-align:center}
+.price h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:1rem 0 1.8rem}
+.price p{max-width:36em;margin:0 auto}
+.quote{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;max-width:720px;margin:0 auto;text-align:left}
+.quote .full{grid-column:1/-1}
+.quote div.full{text-align:center;margin-top:.6rem}
+.quote label{font-family:Mulish,sans-serif;font-size:.8rem;font-weight:600;color:var(--white)}
+.quote input,.quote select,.quote textarea{display:block;width:100%;margin-top:.5rem;padding:.8rem 1rem;border:1px solid var(--white);border-radius:0;background:var(--white);color:var(--ink);font:400 1rem/1.5 Barlow,system-ui,sans-serif}
+.quote select{height:3.2rem}
+.quote textarea{resize:vertical}
+.quote .btn{background:none;cursor:pointer}
+.cta :focus-visible{outline-color:var(--white)}
+.cta .hint{max-width:36em;margin:2rem auto 0;color:var(--white)}
+.cta .hint a{text-decoration:underline;text-underline-offset:3px}
+
 footer{padding:4.5rem 0 3rem;text-align:center}
 footer .flogo{width:150px;margin:0 auto 2rem}
 footer .links{display:flex;justify-content:center;gap:2.4rem;flex-wrap:wrap;margin-bottom:2.4rem}
@@ -174,6 +189,7 @@ footer small{font-size:.8rem;letter-spacing:.06em}
   .folio .item:nth-child(2){margin-top:0}
   .hero figure::before{inset:1.4rem -1.4rem -1.4rem 1.4rem}
   .hero figure{margin-right:1.4rem}
+  .quote{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -193,6 +209,7 @@ footer small{font-size:.8rem;letter-spacing:.06em}
         <li><a href="#apropos">À propos</a></li>
         <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#histoires">Galerie</a></li>
+        <li><a href="#tarif">Tarif</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -207,8 +224,8 @@ footer small{font-size:.8rem;letter-spacing:.06em}
     <div>
       <span class="kicker">Photographe à Lille</span>
       <h1 class="serif">Inspiré par l'instant <em>créé pour vous</em></h1>
-      <p>Mariages, événements, entreprises : je capture les émotions telles qu'elles se vivent, sans poses figées, pour vous offrir des souvenirs qui vous ressemblent.</p>
-      <a class="btn" href="#portfolio">Découvrir</a>
+      <p>Entreprises, mariages, PACS, événements professionnels : je capture les moments tels qu'ils se vivent, sans poses figées, pour vous offrir des images qui vous ressemblent.</p>
+      <a class="btn" href="#contact">Demander un devis</a>
       <div class="social">
         <a href="https://www.instagram.com/jover.agency/" target="_blank" rel="noopener" aria-label="Instagram @jover.agency">
           <svg viewBox="0 0 24 24" class="ic"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg>
@@ -226,7 +243,7 @@ footer small{font-size:.8rem;letter-spacing:.06em}
   <div class="wrap">
     <span class="kicker">Mon approche</span>
     <h2 class="serif">Photos authentiques</h2>
-    <p>Une belle photo, c'est un moment qu'on revit à chaque fois qu'on la regarde. Concert, festival, PACS ou séance pour une entreprise : je me fonds dans l'ambiance pour saisir les rires, les regards et les détails qui la rendent unique. Des images sincères, pensées pour durer.</p>
+    <p>Une belle photo, c'est un moment qu'on revit à chaque fois qu'on la regarde. Séance en entreprise, mariage, PACS ou événement professionnel : je me fonds dans l'ambiance pour saisir les rires, les regards et les détails qui la rendent unique. Des images sincères, pensées pour durer.</p>
   </div>
 </section>
 
@@ -234,22 +251,22 @@ footer small{font-size:.8rem;letter-spacing:.06em}
   <div class="wrap">
     <div class="grid">
       <article class="item reveal">
+        <div class="shot"><picture><source type="image/avif" srcset="pics/photos/pro-famille-flamme-400.avif 400w, pics/photos/pro-famille-flamme-700.avif 700w, pics/photos/pro-famille-flamme-900.avif 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><source type="image/webp" srcset="pics/photos/pro-famille-flamme-400.webp 400w, pics/photos/pro-famille-flamme-700.webp 700w, pics/photos/pro-famille-flamme-900.webp 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><img src="pics/photos/pro-famille-flamme-700.webp" alt="Deux membres de l'équipe de La famille Flamme échangent dans leur showroom" width="700" height="933" loading="lazy" decoding="async"></picture></div>
+        <span class="kicker">Portfolio</span>
+        <h3 class="serif">Entreprises</h3>
+        <p>Sociétés, commerces, artisans : vos équipes, votre savoir-faire et vos lieux, pour votre site et vos réseaux.</p>
+      </article>
+      <article class="item reveal">
         <div class="shot"><picture><source type="image/avif" srcset="pics/photos/mariage-pacs-etreinte-400.avif 400w, pics/photos/mariage-pacs-etreinte-700.avif 700w, pics/photos/mariage-pacs-etreinte-900.avif 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><source type="image/webp" srcset="pics/photos/mariage-pacs-etreinte-400.webp 400w, pics/photos/mariage-pacs-etreinte-700.webp 700w, pics/photos/mariage-pacs-etreinte-900.webp 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><img src="pics/photos/mariage-pacs-etreinte-700.webp" alt="Un couple s'enlace en riant dans un jardin lors de leur PACS" width="700" height="933" loading="lazy" decoding="async"></picture></div>
         <span class="kicker">Portfolio</span>
         <h3 class="serif">Mariage &amp; PACS</h3>
         <p>Des préparatifs à la dernière danse, votre union racontée avec douceur et spontanéité.</p>
       </article>
       <article class="item reveal">
-        <div class="shot"><picture><source type="image/avif" srcset="pics/photos/evenement-concert-rap-400.avif 400w, pics/photos/evenement-concert-rap-700.avif 700w, pics/photos/evenement-concert-rap-900.avif 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><source type="image/webp" srcset="pics/photos/evenement-concert-rap-400.webp 400w, pics/photos/evenement-concert-rap-700.webp 700w, pics/photos/evenement-concert-rap-900.webp 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><img src="pics/photos/evenement-concert-rap-700.webp" alt="Un rappeur chante sous les projecteurs lors d'un showcase à l'Ozone" width="700" height="933" loading="lazy" decoding="async"></picture></div>
+        <div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-festival-scene-360.avif 360w, pics/photos/galerie-festival-scene-600.avif 600w, pics/photos/galerie-festival-scene-900.avif 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><source type="image/webp" srcset="pics/photos/galerie-festival-scene-360.webp 360w, pics/photos/galerie-festival-scene-600.webp 600w, pics/photos/galerie-festival-scene-900.webp 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><img src="pics/photos/galerie-festival-scene-600.webp" alt="Une chanteuse sur scène en plein air au Festival des producteurs" width="600" height="600" loading="lazy" decoding="async"></picture></div>
         <span class="kicker">Portfolio</span>
-        <h3 class="serif">Événementiel</h3>
-        <p>Concerts, festivals, soirées, braderie : l'énergie de vos événements, du début à la fin.</p>
-      </article>
-      <article class="item reveal">
-        <div class="shot"><picture><source type="image/avif" srcset="pics/photos/pro-famille-flamme-400.avif 400w, pics/photos/pro-famille-flamme-700.avif 700w, pics/photos/pro-famille-flamme-900.avif 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><source type="image/webp" srcset="pics/photos/pro-famille-flamme-400.webp 400w, pics/photos/pro-famille-flamme-700.webp 700w, pics/photos/pro-famille-flamme-900.webp 900w" sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:960px) 45vw, 340px"><img src="pics/photos/pro-famille-flamme-700.webp" alt="Deux membres de l'équipe de La famille Flamme échangent dans leur showroom" width="700" height="933" loading="lazy" decoding="async"></picture></div>
-        <span class="kicker">Portfolio</span>
-        <h3 class="serif">Professionnels</h3>
-        <p>Entreprises, commerces, artisans : vos équipes et vos lieux, pour votre site et vos réseaux.</p>
+        <h3 class="serif">Événements professionnels</h3>
+        <p>Salons, inaugurations, festivals, temps forts d'équipe : vos événements racontés du début à la fin.</p>
       </article>
     </div>
   </div>
@@ -294,8 +311,8 @@ footer small{font-size:.8rem;letter-spacing:.06em}
     <div class="reveal">
       <span class="kicker">À propos</span>
       <h2 class="serif">Moi, c'est Jover</h2>
-      <p>Photographe basé à Lille, j'aime les gens, les fêtes et les moments qui ne se rejouent pas. Mon objectif : que vous oubliiez l'appareil, pour que vos photos gardent toute leur spontanéité.</p>
-      <p>Que ce soit pour votre mariage, un événement ou l'image de votre entreprise, je vous accompagne avec écoute et bonne humeur, et je vous livre des photos soignées, prêtes à être partagées.</p>
+      <p>Photographe basé à Lille, j'aime les gens, les belles rencontres et les moments qui ne se rejouent pas. Mon objectif : que vous oubliiez l'appareil, pour que vos photos gardent toute leur spontanéité.</p>
+      <p>Que ce soit pour l'image de votre entreprise, votre mariage, votre PACS ou un événement professionnel, je vous accompagne avec écoute et bonne humeur, et je vous livre des photos soignées, prêtes à être partagées.</p>
     </div>
   </div>
 </section>
@@ -305,27 +322,46 @@ footer small{font-size:.8rem;letter-spacing:.06em}
     <h2 class="serif reveal">Vos histoires en images</h2>
     <p class="sub reveal">Quelques moments capturés ces derniers mois</p>
     <div class="grid reveal">
-      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-braderie-fanfare-360.avif 360w, pics/photos/galerie-braderie-fanfare-600.avif 600w, pics/photos/galerie-braderie-fanfare-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-braderie-fanfare-360.webp 360w, pics/photos/galerie-braderie-fanfare-600.webp 600w, pics/photos/galerie-braderie-fanfare-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-braderie-fanfare-600.webp" alt="Une fanfare joue au milieu de la foule" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Braderie de Lille</figcaption></figure>
-      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-24h-mans-moto-360.avif 360w, pics/photos/galerie-24h-mans-moto-600.avif 600w, pics/photos/galerie-24h-mans-moto-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-24h-mans-moto-360.webp 360w, pics/photos/galerie-24h-mans-moto-600.webp 600w, pics/photos/galerie-24h-mans-moto-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-24h-mans-moto-600.webp" alt="Une moto de course passe devant la ligne des stands" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>24 Heures Motos, Le Mans</figcaption></figure>
-      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-ephemere-trio-360.avif 360w, pics/photos/galerie-ephemere-trio-600.avif 600w, pics/photos/galerie-ephemere-trio-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-ephemere-trio-360.webp 360w, pics/photos/galerie-ephemere-trio-600.webp 600w, pics/photos/galerie-ephemere-trio-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-ephemere-trio-600.webp" alt="Deux festivaliers en chapeaux de paille sourient à l'objectif" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Festival L'Éphémère</figcaption></figure>
-      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-concert-rouge-360.avif 360w, pics/photos/galerie-concert-rouge-600.avif 600w, pics/photos/galerie-concert-rouge-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-concert-rouge-360.webp 360w, pics/photos/galerie-concert-rouge-600.webp 600w, pics/photos/galerie-concert-rouge-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-concert-rouge-600.webp" alt="Un rappeur chante sous une lumière rouge et rose" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Showcase à l'Ozone</figcaption></figure>
-      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-festival-scene-360.avif 360w, pics/photos/galerie-festival-scene-600.avif 600w, pics/photos/galerie-festival-scene-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-festival-scene-360.webp 360w, pics/photos/galerie-festival-scene-600.webp 600w, pics/photos/galerie-festival-scene-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-festival-scene-600.webp" alt="Une chanteuse sur scène en plein air au Festival des producteurs" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Festival des producteurs</figcaption></figure>
       <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-atelier-velo-360.avif 360w, pics/photos/galerie-atelier-velo-600.avif 600w, pics/photos/galerie-atelier-velo-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-atelier-velo-360.webp 360w, pics/photos/galerie-atelier-velo-600.webp 600w, pics/photos/galerie-atelier-velo-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-atelier-velo-600.webp" alt="Un mécanicien répare une roue de vélo dans son atelier" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Atelier Ours Roux</figcaption></figure>
       <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-pacs-amies-360.avif 360w, pics/photos/galerie-pacs-amies-600.avif 600w, pics/photos/galerie-pacs-amies-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-pacs-amies-360.webp 360w, pics/photos/galerie-pacs-amies-600.webp 600w, pics/photos/galerie-pacs-amies-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-pacs-amies-600.webp" alt="Un groupe d'amies sourit sur un balcon lors d'un PACS" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>PACS</figcaption></figure>
-      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-ozone-etincelles-360.avif 360w, pics/photos/galerie-ozone-etincelles-600.avif 600w, pics/photos/galerie-ozone-etincelles-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-ozone-etincelles-360.webp 360w, pics/photos/galerie-ozone-etincelles-600.webp 600w, pics/photos/galerie-ozone-etincelles-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-ozone-etincelles-600.webp" alt="Un présentoir de bouteilles avec des cierges magiques dans une boîte de nuit" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Soirée à l'Ozone</figcaption></figure>
       <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-barbier-360.avif 360w, pics/photos/galerie-barbier-600.avif 600w, pics/photos/galerie-barbier-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-barbier-360.webp 360w, pics/photos/galerie-barbier-600.webp 600w, pics/photos/galerie-barbier-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-barbier-600.webp" alt="Un fauteuil de barbier vintage en cuir noir" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Barber at work</figcaption></figure>
+      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-braderie-fanfare-360.avif 360w, pics/photos/galerie-braderie-fanfare-600.avif 600w, pics/photos/galerie-braderie-fanfare-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-braderie-fanfare-360.webp 360w, pics/photos/galerie-braderie-fanfare-600.webp 600w, pics/photos/galerie-braderie-fanfare-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-braderie-fanfare-600.webp" alt="Une fanfare joue au milieu de la foule" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Braderie de Lille</figcaption></figure>
+      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-ephemere-trio-360.avif 360w, pics/photos/galerie-ephemere-trio-600.avif 600w, pics/photos/galerie-ephemere-trio-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-ephemere-trio-360.webp 360w, pics/photos/galerie-ephemere-trio-600.webp 600w, pics/photos/galerie-ephemere-trio-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-ephemere-trio-600.webp" alt="Deux festivaliers en chapeaux de paille sourient à l'objectif" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Festival L'Éphémère</figcaption></figure>
+      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-24h-mans-moto-360.avif 360w, pics/photos/galerie-24h-mans-moto-600.avif 600w, pics/photos/galerie-24h-mans-moto-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-24h-mans-moto-360.webp 360w, pics/photos/galerie-24h-mans-moto-600.webp 600w, pics/photos/galerie-24h-mans-moto-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-24h-mans-moto-600.webp" alt="Une moto de course passe devant la ligne des stands" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>24 Heures Motos, Le Mans</figcaption></figure>
       <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-guinguette-360.avif 360w, pics/photos/galerie-guinguette-600.avif 600w, pics/photos/galerie-guinguette-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-guinguette-360.webp 360w, pics/photos/galerie-guinguette-600.webp 600w, pics/photos/galerie-guinguette-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-guinguette-600.webp" alt="Trois amis déguisés en hippies font le signe de la paix" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Fête années 80</figcaption></figure>
-      <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-selfie-foule-360.avif 360w, pics/photos/galerie-selfie-foule-600.avif 600w, pics/photos/galerie-selfie-foule-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-selfie-foule-360.webp 360w, pics/photos/galerie-selfie-foule-600.webp 600w, pics/photos/galerie-selfie-foule-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-selfie-foule-600.webp" alt="Un artiste fait un selfie avec la foule depuis la scène" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Showcase à l'Ozone</figcaption></figure>
       <figure><div class="shot"><picture><source type="image/avif" srcset="pics/photos/galerie-lille-beffroi-360.avif 360w, pics/photos/galerie-lille-beffroi-600.avif 600w, pics/photos/galerie-lille-beffroi-900.avif 900w" sizes="(max-width:960px) 45vw, 270px"><source type="image/webp" srcset="pics/photos/galerie-lille-beffroi-360.webp 360w, pics/photos/galerie-lille-beffroi-600.webp 600w, pics/photos/galerie-lille-beffroi-900.webp 900w" sizes="(max-width:960px) 45vw, 270px"><img src="pics/photos/galerie-lille-beffroi-600.webp" alt="Le beffroi de la Chambre de commerce de Lille au coucher du soleil" width="600" height="600" loading="lazy" decoding="async"></picture></div><figcaption>Lille</figcaption></figure>
     </div>
     <div class="more"><a class="btn" href="https://www.instagram.com/jover.agency/" target="_blank" rel="noopener">Suivre @jover.agency</a></div>
   </div>
 </section>
 
+<section class="price" id="tarif">
+  <div class="wrap reveal">
+    <span class="kicker">Tarif</span>
+    <h2 class="serif">Environ 150 € de l'heure</h2>
+    <p>Chaque projet est différent : le devis dépend de la durée, du lieu et de vos besoins. Décrivez-moi le vôtre pour recevoir un prix précis.</p>
+  </div>
+</section>
+
 <section class="cta" id="contact">
   <div class="wrap">
-    <p class="serif">Vous recherchez un photographe dans le Nord-Pas-de-Calais ?</p>
-    <a class="btn" href="mailto:contact@jover.agency">Contactez-moi</a>
+    <h2 class="serif">Parlez-moi de votre projet</h2>
+    <form class="quote" id="devis">
+      <label>Votre nom<input name="nom" autocomplete="name" required></label>
+      <label>Votre projet<select name="projet" required>
+        <option value="">Choisir…</option>
+        <option>Photos d'entreprise</option>
+        <option>Mariage</option>
+        <option>PACS</option>
+        <option>Événement professionnel</option>
+        <option>Autre</option>
+      </select></label>
+      <label>Date envisagée<input name="date" placeholder="Ex. : 12 juin, ou à définir"></label>
+      <label>Lieu<input name="lieu" placeholder="Ville ou adresse"></label>
+      <label class="full">Votre message<textarea name="message" rows="5" required></textarea></label>
+      <div class="full"><button class="btn" type="submit">Préparer mon e-mail</button></div>
+    </form>
+    <p class="hint">Le bouton ouvre votre messagerie avec la demande déjà rédigée, il ne reste qu'à l'envoyer. Vous pouvez aussi écrire directement à <a href="mailto:contact@jover.agency">contact@jover.agency</a>.</p>
   </div>
 </section>
 
@@ -356,6 +392,13 @@ footer small{font-size:.8rem;letter-spacing:.06em}
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.01,rootMargin:'0px 0px -4% 0px'});
     els.forEach(function(el){io.observe(el)});
   } else { els.forEach(function(el){el.classList.add('in')}); }
+  // demande de devis : ouvre la messagerie du visiteur avec le message rédigé
+  document.getElementById('devis').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=new FormData(this),v=function(k){return (f.get(k)||'').trim()};
+    var corps=['Bonjour Jover,','',v('message'),'','Projet : '+v('projet'),'Date : '+(v('date')||'à définir'),'Lieu : '+(v('lieu')||'à définir'),'',v('nom')].join('\r\n').replace(/\r?\n/g,'\r\n');
+    location.href='mailto:contact@jover.agency?subject='+encodeURIComponent('Demande de devis : '+v('projet'))+'&body='+encodeURIComponent(corps);
+  });
   document.getElementById('y').textContent=new Date().getFullYear();
 })();
 </script>
