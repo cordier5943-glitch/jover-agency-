@@ -1,6 +1,6 @@
 # Jover — site photographe
 
-Site vitrine de Jover, photographe à Lille (mariage & PACS, événementiel, professionnels).
+Site vitrine de Jover, photographe à Lille (entreprises, mariages & PACS, événements professionnels).
 
 - **En ligne :** https://cordier5943-glitch.github.io/jover-agency-/
 - **Dépôt :** https://github.com/cordier5943-glitch/jover-agency-
@@ -19,36 +19,37 @@ Site vitrine de Jover, photographe à Lille (mariage & PACS, événementiel, pro
 
 1. Accueil : accroche + portrait
 2. Photos authentiques : l'approche
-3. Portfolio : Mariage & PACS, Événementiel, Professionnels
+3. Portfolio : Entreprises, Mariage & PACS, Événements professionnels
 4. Zone de déplacement + bandeau feux d'artifice
 5. Le jour J : Préparatifs, Cérémonie, Réception, Soirée
 6. À propos
-7. Vos histoires en images : galerie de 12 photos légendées
-8. Contact (e-mail et Instagram, pas de prise de rendez-vous)
+7. Vos histoires en images : galerie de 8 photos légendées
+8. Tarif (environ 150 € de l'heure)
+9. Contact : le formulaire prépare un e-mail dans la messagerie du visiteur (aucune donnée stockée)
 
 ## Origine des photos (disque D:)
 
 | Fichier du site | Séance | Original |
 |---|---|---|
-| evenement-concert-rap, og-partage | Showcase à l'Ozone | archives photos\Photo SHOW CASE\A7V06351.jpg |
+| evenement-concert-rap (retirée de la page) | Showcase à l'Ozone | archives photos\Photo SHOW CASE\A7V06351.jpg |
 | mariage-pacs-etreinte | PACS | archives photos\pax amélie\DSC01379.jpg |
 | pro-famille-flamme | La famille Flamme | archives photos\famille flamme\A7V03699.jpg |
 | band-feux-artifice | Festival L'Éphémère | archives photos\ephemere\vrai photo\A7V04259.jpg |
 | jourj-preparatifs | Mariage, domaine Le Comte | archives photos\cheval mariage\Exportation sans titre\DSC08533 |
-| jourj-ceremonie | PACS | archives photos\pax amélie\A7V03454.jpg |
+| jourj-ceremonie, og-partage | PACS | archives photos\pax amélie\A7V03454.jpg |
 | jourj-reception | Mariage, domaine Le Comte | archives photos\cheval mariage\Exportation sans titre\DSC08502 |
 | jourj-soiree | PACS | archives photos\pax amélie\A7V03549.jpg |
 | galerie-braderie-fanfare | Braderie de Lille | archives photos\braderie\A7V05189.jpg |
 | galerie-24h-mans-moto | 24 Heures Motos | MES VRAI PHOTOS\Exportation sans titre\DSC07279 |
 | galerie-ephemere-trio | Festival L'Éphémère | archives photos\ephemere\vrai photo\DSC01570.jpg |
-| galerie-concert-rouge | Showcase à l'Ozone | archives photos\Photo SHOW CASE\A7V06491.jpg |
+| galerie-concert-rouge (retirée de la page) | Showcase à l'Ozone | archives photos\Photo SHOW CASE\A7V06491.jpg |
 | galerie-festival-scene | Festival des producteurs | archives photos\Lille tables et Toques\festival des producteurs\…\DSC07684 |
 | galerie-atelier-velo | Ours Roux | archives photos\ours roux\PHOTOS\séléction\…\DSC08339 |
 | galerie-pacs-amies | PACS | archives photos\pax amélie\DSC01338.jpg |
-| galerie-ozone-etincelles | Soirée à l'Ozone | archives photos\Ozone\A7V06195.jpg |
+| galerie-ozone-etincelles (retirée de la page) | Soirée à l'Ozone | archives photos\Ozone\A7V06195.jpg |
 | galerie-barbier | Barber at work | archives photos\B-lee coiffeur\barber at work\planity\A7V05002.jpg |
 | galerie-guinguette | Fête années 80 | archives photos\années 80\A7V00431.jpg |
-| galerie-selfie-foule | Showcase à l'Ozone | archives photos\Photo SHOW CASE\A7V06525.jpg |
+| galerie-selfie-foule (retirée de la page) | Showcase à l'Ozone | archives photos\Photo SHOW CASE\A7V06525.jpg |
 | galerie-lille-beffroi | Balade à Lille | archives photos\lille avec clarisse\Exportation sans titre\DSC08447 |
 
 Les photos du festival L'Éphémère ont été recadrées pour retirer le filigrane du client.
